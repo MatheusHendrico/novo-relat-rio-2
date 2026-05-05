@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novo Relatório 2</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://www.gstatic.com/charts/loader.js"></script>
+  <style>* { box-sizing: border-box; } body {margin: 0;}.gjs-row{display:flex;justify-content:flex-start;align-items:stretch;flex-wrap:nowrap;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;}#ig3pg{height:300px;}#i2osi{height:300px;}#iyyii{height:300px;}#iqbnp{height:300px;}#i2p13{height:300px;}#i3ika{height:300px;}#i76tl{height:300px;}#ivfls{height:300px;}#i1wsk{height:350px;}@media (max-width: 768px){.gjs-row{flex-wrap:wrap;}}</style>
+</head>
+<body>
+  <body id="isja"><div class="gjs-row" id="is0g"></div><div class="gjs-row" id="il92"></div><div id="i1cvu" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="ig3pg"><canvas></canvas></div></div><div id="ifdyw" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="iyyii"><canvas></canvas></div></div><div id="irmus" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="iqbnp"><canvas></canvas></div></div><div id="izrro" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="i3ika"><canvas></canvas></div></div><div id="i3b6r" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-map-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div data-map-container="" class="relative w-full flex justify-center" id="i1wsk"></div></div><div id="ivo6o" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="ivfls"><canvas></canvas></div></div><div id="iad8j" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="i76tl"><canvas></canvas></div></div><div id="iac8j" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="i2p13"><canvas></canvas></div></div><div id="iw02r" class="bg-white p-6 rounded-xl shadow-md border border-gray-100 w-full mb-6"><h3 data-chart-title="" class="text-gray-800 font-bold text-lg mb-4 text-center border-b pb-2"></h3><div class="relative w-full" id="i2osi"><canvas></canvas></div></div></body><script>var props = {"i1cvu":{"chartTitle":"Gráfico de Barras Verticais","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"bar"},"ifdyw":{"chartTitle":"Gráfico de Linhas","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"line"},"irmus":{"chartTitle":"Teste","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Teste 01, Teste 02","chartData":"12, 19, 3, 45 ; 5, 10, 8,36; 10,20,30,82","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"line"},"izrro":{"chartTitle":"Gráfico de Rosca","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"doughnut"},"ivo6o":{"chartTitle":"Gráfico de Área Polar","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"polarArea"},"iad8j":{"chartTitle":"Gráfico de Radar","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"radar"},"iac8j":{"chartTitle":"Gráfico de Pizza","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"pie"},"iw02r":{"chartTitle":"Gráfico de Barras Horizontais","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"horizontalBar"}};
+          var ids = Object.keys(props).map(function(id) { return '#'+id }).join(',');
+          var els = document.querySelectorAll(ids);
+          for (var i = 0, len = els.length; i < len; i++) {
+            var el = els[i];
+            (function(props) {
+                var el = this;
+                var initChart = function() {
+                  if (typeof Chart === 'undefined') { setTimeout(initChart, 100); return; }
+                  var canvas = el.querySelector('canvas');
+                  var ctx = canvas.getContext('2d');
+                  
+                  el.querySelector('[data-chart-title]').innerText = props.chartTitle;
+                  if (window['chart_' + el.id]) window['chart_' + el.id].destroy();
+
+                  var labels = props.chartLabels.split(',').map(function(s){ return s.trim(); });
+                  var datasetNames = props.chartDatasetNames.split(',').map(function(s){ return s.trim(); });
+                  var dataGroups = props.chartData.split(';'); 
+                  var colors = props.chartColors.split(',').map(function(s){ return s.trim(); });
+                  
+                  var isHorizontal = props.chartType === 'horizontalBar';
+                  var actualType = isHorizontal ? 'bar' : props.chartType;
+
+                  var chartDatasets = dataGroups.map(function(groupStr, i) {
+                    var dataArr = groupStr.split(',').map(function(s){ return Number(s.trim()); });
+                    var color = colors[i % colors.length]; 
+                    
+                    var isLineOrRadar = actualType === 'line' || actualType === 'radar';
+                    var isSingleDataset = dataGroups.length === 1;
+
+                    var bgColor = isLineOrRadar ? color + '40' : (isSingleDataset ? colors : color);
+                    var borderColor = isLineOrRadar ? color : (isSingleDataset ? '#ffffff' : color);
+
+                    return {
+                      label: datasetNames[i] || ('Série ' + (i + 1)),
+                      data: dataArr, backgroundColor: bgColor, borderColor: borderColor,
+                      borderWidth: isLineOrRadar ? 3 : (isSingleDataset ? 2 : 1),
+                      borderRadius: actualType === 'bar' ? 4 : 0, tension: 0.4,
+                      fill: isLineOrRadar && isSingleDataset 
+                    };
+                  });
+
+                  window['chart_' + el.id] = new Chart(ctx, {
+                    type: actualType, data: { labels: labels, datasets: chartDatasets },
+                    options: { 
+                      responsive: true, maintainAspectRatio: false, indexAxis: isHorizontal ? 'y' : 'x', 
+                      plugins: { legend: { display: dataGroups.length > 1 || actualType === 'pie' || actualType === 'doughnut', position: 'bottom' } } 
+                    }
+                  });
+                };
+                initChart();
+              }.bind(el))(props[el.id]);
+          }
+          var props = {"i3b6r":{"mapTitle":"Densidade Demográfica","mapRegion":"BR","mapData":"BR-SP: 100, BR-RJ: 80, BR-MG: 60","mapColorMin":"#e0e7ff","mapColorMax":"#4f46e5"}};
+          var ids = Object.keys(props).map(function(id) { return '#'+id }).join(',');
+          var els = document.querySelectorAll(ids);
+          for (var i = 0, len = els.length; i < len; i++) {
+            var el = els[i];
+            (function(props) {
+                var el = this;
+                var titleEl = el.querySelector('[data-map-title]');
+                var containerEl = el.querySelector('[data-map-container]');
+                titleEl.innerText = props.mapTitle;
+
+                var drawRegionsMap = function() {
+                  var dataArray = [['Região', 'Valor']];
+                  var pairs = props.mapData.split(',');
+                  for (var i = 0; i < pairs.length; i++) {
+                    var p = pairs[i].split(':');
+                    if (p.length === 2) dataArray.push([p[0].trim(), Number(p[1].trim())]);
+                  }
+
+                  var data = google.visualization.arrayToDataTable(dataArray);
+                  var options = {
+                    region: props.mapRegion, colorAxis: {colors: [props.mapColorMin, props.mapColorMax]},
+                    backgroundColor: 'transparent', datalessRegionColor: '#f3f4f6', defaultColor: '#f5f5f5'
+                  };
+                  if (props.mapRegion.length === 2 && props.mapRegion.toLowerCase() !== 'world') options.resolution = 'provinces';
+
+                  var chart = new google.visualization.GeoChart(containerEl);
+                  chart.draw(data, options);
+                };
+
+                var initMap = function() {
+                  if (typeof google === 'undefined' || typeof google.visualization === 'undefined') {
+                    if (typeof google !== 'undefined' && google.charts) {
+                      google.charts.load('current', { 'packages':['geochart'], 'callback': drawRegionsMap });
+                    } else { setTimeout(initMap, 100); }
+                  } else { drawRegionsMap(); }
+                };
+                initMap();
+              }.bind(el))(props[el.id]);
+          }</script>
+  <script>var props = {"i1cvu":{"chartTitle":"Gráfico de Barras Verticais","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"bar"},"ifdyw":{"chartTitle":"Gráfico de Linhas","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"line"},"irmus":{"chartTitle":"Teste","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Teste 01, Teste 02","chartData":"12, 19, 3, 45 ; 5, 10, 8,36; 10,20,30,82","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"line"},"izrro":{"chartTitle":"Gráfico de Rosca","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"doughnut"},"ivo6o":{"chartTitle":"Gráfico de Área Polar","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"polarArea"},"iad8j":{"chartTitle":"Gráfico de Radar","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"radar"},"iac8j":{"chartTitle":"Gráfico de Pizza","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"pie"},"iw02r":{"chartTitle":"Gráfico de Barras Horizontais","chartLabels":"Jan, Fev, Mar, Abr, Mai, Jun","chartDatasetNames":"Série 1","chartData":"12, 19, 3, 5, 8, 15","chartColors":"#4f46e5, #ec4899, #10b981, #f59e0b, #3b82f6, #8b5cf6","chartType":"horizontalBar"}};
+          var ids = Object.keys(props).map(function(id) { return '#'+id }).join(',');
+          var els = document.querySelectorAll(ids);
+          for (var i = 0, len = els.length; i < len; i++) {
+            var el = els[i];
+            (function(props) {
+                var el = this;
+                var initChart = function() {
+                  if (typeof Chart === 'undefined') { setTimeout(initChart, 100); return; }
+                  var canvas = el.querySelector('canvas');
+                  var ctx = canvas.getContext('2d');
+                  
+                  el.querySelector('[data-chart-title]').innerText = props.chartTitle;
+                  if (window['chart_' + el.id]) window['chart_' + el.id].destroy();
+
+                  var labels = props.chartLabels.split(',').map(function(s){ return s.trim(); });
+                  var datasetNames = props.chartDatasetNames.split(',').map(function(s){ return s.trim(); });
+                  var dataGroups = props.chartData.split(';'); 
+                  var colors = props.chartColors.split(',').map(function(s){ return s.trim(); });
+                  
+                  var isHorizontal = props.chartType === 'horizontalBar';
+                  var actualType = isHorizontal ? 'bar' : props.chartType;
+
+                  var chartDatasets = dataGroups.map(function(groupStr, i) {
+                    var dataArr = groupStr.split(',').map(function(s){ return Number(s.trim()); });
+                    var color = colors[i % colors.length]; 
+                    
+                    var isLineOrRadar = actualType === 'line' || actualType === 'radar';
+                    var isSingleDataset = dataGroups.length === 1;
+
+                    var bgColor = isLineOrRadar ? color + '40' : (isSingleDataset ? colors : color);
+                    var borderColor = isLineOrRadar ? color : (isSingleDataset ? '#ffffff' : color);
+
+                    return {
+                      label: datasetNames[i] || ('Série ' + (i + 1)),
+                      data: dataArr, backgroundColor: bgColor, borderColor: borderColor,
+                      borderWidth: isLineOrRadar ? 3 : (isSingleDataset ? 2 : 1),
+                      borderRadius: actualType === 'bar' ? 4 : 0, tension: 0.4,
+                      fill: isLineOrRadar && isSingleDataset 
+                    };
+                  });
+
+                  window['chart_' + el.id] = new Chart(ctx, {
+                    type: actualType, data: { labels: labels, datasets: chartDatasets },
+                    options: { 
+                      responsive: true, maintainAspectRatio: false, indexAxis: isHorizontal ? 'y' : 'x', 
+                      plugins: { legend: { display: dataGroups.length > 1 || actualType === 'pie' || actualType === 'doughnut', position: 'bottom' } } 
+                    }
+                  });
+                };
+                initChart();
+              }.bind(el))(props[el.id]);
+          }
+          var props = {"i3b6r":{"mapTitle":"Densidade Demográfica","mapRegion":"BR","mapData":"BR-SP: 100, BR-RJ: 80, BR-MG: 60","mapColorMin":"#e0e7ff","mapColorMax":"#4f46e5"}};
+          var ids = Object.keys(props).map(function(id) { return '#'+id }).join(',');
+          var els = document.querySelectorAll(ids);
+          for (var i = 0, len = els.length; i < len; i++) {
+            var el = els[i];
+            (function(props) {
+                var el = this;
+                var titleEl = el.querySelector('[data-map-title]');
+                var containerEl = el.querySelector('[data-map-container]');
+                titleEl.innerText = props.mapTitle;
+
+                var drawRegionsMap = function() {
+                  var dataArray = [['Região', 'Valor']];
+                  var pairs = props.mapData.split(',');
+                  for (var i = 0; i < pairs.length; i++) {
+                    var p = pairs[i].split(':');
+                    if (p.length === 2) dataArray.push([p[0].trim(), Number(p[1].trim())]);
+                  }
+
+                  var data = google.visualization.arrayToDataTable(dataArray);
+                  var options = {
+                    region: props.mapRegion, colorAxis: {colors: [props.mapColorMin, props.mapColorMax]},
+                    backgroundColor: 'transparent', datalessRegionColor: '#f3f4f6', defaultColor: '#f5f5f5'
+                  };
+                  if (props.mapRegion.length === 2 && props.mapRegion.toLowerCase() !== 'world') options.resolution = 'provinces';
+
+                  var chart = new google.visualization.GeoChart(containerEl);
+                  chart.draw(data, options);
+                };
+
+                var initMap = function() {
+                  if (typeof google === 'undefined' || typeof google.visualization === 'undefined') {
+                    if (typeof google !== 'undefined' && google.charts) {
+                      google.charts.load('current', { 'packages':['geochart'], 'callback': drawRegionsMap });
+                    } else { setTimeout(initMap, 100); }
+                  } else { drawRegionsMap(); }
+                };
+                initMap();
+              }.bind(el))(props[el.id]);
+          }</script>
+</body>
+</html>
